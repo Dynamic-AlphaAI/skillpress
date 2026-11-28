@@ -29,6 +29,13 @@ body {
   overflow: hidden;
 }
 
+/* The index, topic and skill pages are ordinary documents that scroll; the library itself does not. */
+html:has([data-document]),
+body:has([data-document]) {
+  height: auto;
+  overflow: visible;
+}
+
 button {
   -webkit-tap-highlight-color: transparent;
 }

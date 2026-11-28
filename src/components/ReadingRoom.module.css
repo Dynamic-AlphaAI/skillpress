@@ -133,6 +133,10 @@
 .indexLine .rule {
   width: 19px;
 }
+.indexLink {
+  color: inherit;
+  text-underline-offset: 3px;
+}
 .collectionHead h2 {
   margin: 6px 0 0;
   font-size: clamp(35px, 3.4vw, 55px);

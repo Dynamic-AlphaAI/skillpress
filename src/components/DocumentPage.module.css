@@ -1,0 +1,554 @@
+/* The index, topic and skill pages: plain printed documents that scroll, beside the 3D library. */
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 max(16px, 4vw);
+  height: 66px;
+  border-bottom: 1px solid #cac4b5;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font: 30px/1 var(--font-serif), Georgia, serif;
+  letter-spacing: -0.055em;
+  color: #292d22;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand svg {
+  color: #46513c;
+}
+.nav {
+  display: flex;
+  gap: 20px;
+  font: 11px var(--font-mono), monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.nav a {
+  color: #414638;
+  text-decoration: none;
+}
+.nav a[aria-current] {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+.nav a:hover,
+.brand:hover {
+  color: var(--ink);
+}
+
+.main {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 26px max(16px, 4vw) 72px;
+  flex: 1;
+}
+
+.crumbs {
+  font: 10.5px var(--font-mono), monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.crumbs li + li::before {
+  content: "/";
+  margin: 0 9px;
+  opacity: 0.6;
+}
+.crumbs a {
+  color: inherit;
+}
+
+.kicker {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 11px;
+  margin: 0;
+  font: 10.5px var(--font-mono), monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #786947;
+}
+.kicker::before {
+  content: "";
+  width: 21px;
+  height: 1px;
+  background: currentColor;
+}
+.mono {
+  font-family: var(--font-mono), monospace;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.headline {
+  margin: 14px 0 10px;
+  font: 400 clamp(44px, 6vw, 82px) / 0.98 var(--font-serif), Georgia, serif;
+  letter-spacing: -0.03em;
+}
+.lede {
+  max-width: 62ch;
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.5;
+  color: #3b3a35;
+}
+.lede a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+/* Skill page hero: the cover beside the title block. */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+  gap: clamp(22px, 4vw, 52px);
+  align-items: end;
+  margin: 26px 0 34px;
+}
+.cover {
+  aspect-ratio: 2 / 3;
+  border-radius: 2px 5px 5px 2px;
+  overflow: hidden;
+  box-shadow:
+    0 1px 0 rgb(27 26 23 / 0.08),
+    0 18px 34px -16px rgb(27 26 23 / 0.45);
+}
+.subtitle {
+  margin: 0 0 14px;
+  font-size: 21px;
+  font-style: italic;
+  line-height: 1.35;
+  color: #3b3a35;
+}
+.author {
+  margin: 0;
+  font: 12px var(--font-mono), monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+.button,
+.buttonQuiet {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  font: 11.5px var(--font-mono), monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.button {
+  background: var(--ink);
+  color: var(--paper);
+}
+.buttonQuiet {
+  color: var(--ink);
+}
+.button:hover {
+  background: #33312b;
+}
+.buttonQuiet:hover {
+  background: rgb(27 26 23 / 0.06);
+}
+
+.section {
+  margin: 0 0 40px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule-soft);
+}
+.section > h2,
+.prose > h2:first-child {
+  margin: 0 0 14px;
+  font: 400 32px/1.05 var(--font-serif), Georgia, serif;
+  letter-spacing: -0.02em;
+}
+.section > p {
+  max-width: 68ch;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 14px 24px;
+  margin: 0 0 40px;
+}
+.stats div {
+  border-top: 1px solid var(--rule-soft);
+  padding-top: 8px;
+}
+.stats dt {
+  font: 10px var(--font-mono), monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+.stats dd {
+  margin: 4px 0 0;
+  font-size: 17px;
+}
+
+.method {
+  margin: 0 0 26px;
+}
+.method h3 {
+  margin: 0 0 4px;
+  font: 500 12px var(--font-mono), monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.method p {
+  max-width: 68ch;
+  margin: 0 0 10px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #3b3a35;
+}
+.method ol {
+  margin: 0 0 10px;
+  padding-left: 22px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.copy {
+  position: relative;
+  border: 1px solid rgb(27 26 23 / 0.18);
+  border-radius: 6px;
+  background: rgb(255 255 255 / 0.35);
+}
+.copy pre {
+  margin: 0;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font: 12.5px/1.6 var(--font-mono), monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.copyHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 8px 6px 16px;
+  border-bottom: 1px solid rgb(27 26 23 / 0.12);
+  font: 10px var(--font-mono), monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+.copyButton {
+  border: 1px solid rgb(27 26 23 / 0.3);
+  border-radius: 999px;
+  padding: 4px 11px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.copyButton:hover {
+  background: rgb(27 26 23 / 0.06);
+}
+.section > .downloads {
+  margin: -4px 0 22px;
+}
+.more {
+  display: inline-block;
+  margin-top: 8px;
+  font: 12px var(--font-mono), monospace;
+  color: var(--ink);
+}
+
+.toc {
+  columns: 2 260px;
+  column-gap: 34px;
+  margin: 0;
+  padding-left: 22px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.toc a {
+  color: inherit;
+  text-decoration-color: rgb(27 26 23 / 0.3);
+  text-underline-offset: 3px;
+}
+.toc .part {
+  font-weight: 600;
+}
+
+/* The SKILL.md itself, as the reader typesets it. */
+.prose {
+  max-width: 74ch;
+  font-size: 18px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4 {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  scroll-margin-top: 20px;
+}
+.prose h1 {
+  font-size: 34px;
+  margin: 44px 0 12px;
+}
+.prose h2 {
+  font-size: 28px;
+  margin: 38px 0 10px;
+}
+.prose h3 {
+  font-size: 22px;
+  margin: 28px 0 8px;
+}
+.prose h4 {
+  font-size: 19px;
+  margin: 22px 0 6px;
+}
+.prose a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+.prose code {
+  font: 0.82em var(--font-mono), monospace;
+  background: rgb(27 26 23 / 0.06);
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+}
+.prose pre {
+  overflow-x: auto;
+  padding: 14px 16px;
+  border: 1px solid rgb(27 26 23 / 0.14);
+  border-radius: 6px;
+  background: rgb(255 255 255 / 0.35);
+  line-height: 1.5;
+}
+.prose pre code {
+  background: none;
+  padding: 0;
+  font-size: 13px;
+}
+.prose blockquote {
+  margin: 18px 0;
+  padding-left: 18px;
+  border-left: 2px solid rgb(27 26 23 / 0.25);
+  font-style: italic;
+}
+.prose table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.prose th,
+.prose td {
+  border: 1px solid rgb(27 26 23 / 0.16);
+  padding: 6px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+.prose hr {
+  border: 0;
+  border-top: 1px solid var(--rule-soft);
+  margin: 30px 0;
+}
+.prose img {
+  max-width: 100%;
+}
+
+/* Lists of books: topic pages, the index and "more like this". */
+.bookList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 0 30px;
+}
+.bookList li {
+  border-top: 1px solid var(--rule-soft);
+}
+.bookList a {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 12px;
+  padding: 13px 0 14px;
+  color: inherit;
+  text-decoration: none;
+}
+.bookList a:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.spine {
+  aspect-ratio: 2 / 3;
+  align-self: start;
+  border-radius: 1px 3px 3px 1px;
+  overflow: hidden;
+  box-shadow: 0 6px 12px -8px rgb(27 26 23 / 0.5);
+}
+.bookList strong {
+  display: block;
+  font: 400 21px/1.1 var(--font-serif), Georgia, serif;
+}
+.bookList small {
+  display: block;
+  margin-top: 4px;
+  font: 10.5px/1.4 var(--font-mono), monospace;
+  color: var(--muted);
+}
+.bookList p {
+  margin: 6px 0 0;
+  font-size: 14.5px;
+  line-height: 1.45;
+  color: #3b3a35;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* The index: compact columns of names under each topic. */
+.indexTopics {
+  margin: 34px 0 0;
+}
+.names {
+  columns: 3 220px;
+  column-gap: 30px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 16px;
+  line-height: 1.35;
+}
+.names li {
+  break-inside: avoid;
+  padding: 5px 0;
+}
+.names a {
+  color: inherit;
+  text-decoration: none;
+}
+.names a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.names small {
+  display: block;
+  font: 10px var(--font-mono), monospace;
+  color: var(--muted);
+}
+.topicLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.topicLinks a {
+  display: inline-block;
+  padding: 6px 12px;
+  border: 1px solid rgb(27 26 23 / 0.22);
+  border-radius: 999px;
+  color: inherit;
+  font: 11px var(--font-mono), monospace;
+  text-decoration: none;
+}
+.topicLinks a:hover,
+.topicLinks a[aria-current] {
+  border-color: var(--ink);
+}
+.topicLinks small {
+  color: var(--muted);
+}
+
+.fine {
+  margin: 34px 0 0;
+  font: 11.5px/1.6 var(--font-mono), monospace;
+  color: var(--muted);
+}
+.fine a {
+  color: inherit;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px 24px;
+  padding: 22px max(16px, 4vw) 30px;
+  border-top: 1px solid #cac4b5;
+  font: 11px var(--font-mono), monospace;
+  color: var(--muted);
+}
+.footer a {
+  color: inherit;
+}
+.footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+@media (max-width: 640px) {
+  .masthead {
+    height: 57px;
+  }
+  .brand {
+    font-size: 25px;
+  }
+  .brand svg {
+    width: 22px;
+  }
+  .nav {
+    gap: 14px;
+    font-size: 10px;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+  .cover {
+    width: 150px;
+  }
+  .prose {
+    font-size: 17px;
+  }
+}

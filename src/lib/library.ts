@@ -133,6 +133,13 @@ export function readEdition(id: string): string | null {
   return md.renderer.render(tokens, md.options, {});
 }
 
+let shared: Library | undefined;
+
+/** One parsed library per build worker: the skill, topic and index pages each need it. */
+export function getLibrary(): Library {
+  return (shared ??= loadLibrary());
+}
+
 export function loadLibrary(): Library {
   const catalog = readCatalog();
   const sources = new Map(catalog.sources.map((src) => [src.id, src]));

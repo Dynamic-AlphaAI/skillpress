@@ -284,7 +284,7 @@ export function Details({
           </a>
         </div>
         <p className={s.fine}>
-          From <a href={book.source.url} target="_blank" rel="noopener noreferrer">{book.source.repo}</a> at{" "}
+          <a href={`/skills/${book.id}`}>This skill’s own page</a>, to link or share. From <a href={book.source.url} target="_blank" rel="noopener noreferrer">{book.source.repo}</a> at{" "}
           <span className={s.mono}>{book.source.commit.slice(0, 7)}</span>. Install counts from{" "}
           <a href={library.ranking.source} target="_blank" rel="noopener noreferrer">skills.sh</a>. Download{" "}
           <a href={book.source.download.zip} download>

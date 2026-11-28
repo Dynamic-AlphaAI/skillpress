@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import dynamic from "next/dynamic";
 import { Fragment, useRef, useState } from "react";
 import type { CSSProperties } from "react";
@@ -136,7 +137,8 @@ export function ReadingRoom({
           <div>
             <div className={s.indexLine}>
               <span className={s.rule} /> {books.length} volumes · {topicCount}{" "}
-              {topicCount === 1 ? "topic" : "topics"}
+              {topicCount === 1 ? "topic" : "topics"} ·{" "}
+              <Link href={category === "all" || category === "unfiled" ? "/skills" : `/topics/${category}`} className={s.indexLink}>Index</Link>
             </div>
             <h2 id="collection-title">{categoryById(category)?.label ?? "On the shelves"}</h2>
           </div>
