@@ -1375,7 +1375,7 @@
   "ranking": {
     "source": "https://skills.sh",
     "metric": "installs",
-    "fetchedAt": "2026-12-23T14:00:29.254Z"
+    "fetchedAt": "2026-12-24T14:03:58.258Z"
   },
   "allDownload": {
     "zip": "/downloads/skillpress-all.zip",
@@ -1389,7 +1389,7 @@
       "source": "pocock-skills",
       "topic": "software-development",
       "rank": 1,
-      "installs": 1411323,
+      "installs": 1413855,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -1406,7 +1406,7 @@
       "source": "pocock-skills",
       "topic": "testing-review",
       "rank": 2,
-      "installs": 1389816,
+      "installs": 1392521,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -1422,7 +1422,7 @@
       "sourcePath": "skills/frontend-design",
       "source": "anthropic",
       "rank": 3,
-      "installs": 1289908,
+      "installs": 1293415,
       "license": "Apache-2.0",
       "plugin": {
         "name": "example-skills",
@@ -1457,7 +1457,7 @@
       "source": "pocock-skills",
       "topic": "team-communication",
       "rank": 4,
-      "installs": 1280499,
+      "installs": 1283105,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -1474,7 +1474,7 @@
       "source": "pocock-skills",
       "topic": "research-planning",
       "rank": 5,
-      "installs": 1220465,
+      "installs": 1222927,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -1491,7 +1491,7 @@
       "source": "pocock-skills",
       "topic": "research-planning",
       "rank": 6,
-      "installs": 1146223,
+      "installs": 1149336,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -1508,7 +1508,7 @@
       "source": "pocock-skills",
       "topic": "software-development",
       "rank": 7,
-      "installs": 1103600,
+      "installs": 1106268,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -1525,7 +1525,7 @@
       "source": "pocock-skills",
       "topic": "team-communication",
       "rank": 8,
-      "installs": 1080405,
+      "installs": 1082730,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -1542,7 +1542,7 @@
       "source": "pocock-skills",
       "topic": "research-planning",
       "rank": 9,
-      "installs": 951609,
+      "installs": 954163,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -1559,7 +1559,7 @@
       "source": "pocock-skills",
       "topic": "writing-documents",
       "rank": 10,
-      "installs": 700085,
+      "installs": 702148,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -1576,7 +1576,7 @@
       "source": "pocock-skills",
       "topic": "writing-documents",
       "rank": 11,
-      "installs": 695751,
+      "installs": 698231,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -1592,7 +1592,7 @@
       "sourcePath": "skills/supabase-postgres-best-practices",
       "source": "supabase",
       "rank": 12,
-      "installs": 529139,
+      "installs": 530002,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -1609,7 +1609,7 @@
       "source": "prisma-skills",
       "topic": "databases",
       "rank": 13,
-      "installs": 495362,
+      "installs": 497482,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -1626,7 +1626,7 @@
       "source": "prisma-skills",
       "topic": "databases",
       "rank": 14,
-      "installs": 478247,
+      "installs": 480333,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -1642,7 +1642,7 @@
       "sourcePath": "skills/brainstorming",
       "source": "superpowers",
       "rank": 15,
-      "installs": 475926,
+      "installs": 476681,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -1679,7 +1679,7 @@
       "sourcePath": "skills/skill-creator",
       "source": "anthropic",
       "rank": 16,
-      "installs": 471844,
+      "installs": 472783,
       "license": "Apache-2.0",
       "plugin": {
         "name": "example-skills",
@@ -1713,7 +1713,7 @@
       "sourcePath": "skills/supabase",
       "source": "supabase",
       "rank": 17,
-      "installs": 397770,
+      "installs": 398378,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -1729,7 +1729,7 @@
       "sourcePath": "skills/systematic-debugging",
       "source": "superpowers",
       "rank": 18,
-      "installs": 387390,
+      "installs": 388459,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -1766,7 +1766,7 @@
       "sourcePath": "skills/writing-plans",
       "source": "superpowers",
       "rank": 19,
-      "installs": 346132,
+      "installs": 346849,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -1804,7 +1804,7 @@
       "source": "neon-skills",
       "topic": "databases",
       "rank": 20,
-      "installs": 342163,
+      "installs": 342897,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -1820,7 +1820,7 @@
       "sourcePath": "skills/verification-before-completion",
       "source": "superpowers",
       "rank": 21,
-      "installs": 326009,
+      "installs": 326982,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -1857,7 +1857,7 @@
       "sourcePath": "skills/using-superpowers",
       "source": "superpowers",
       "rank": 22,
-      "installs": 324534,
+      "installs": 325126,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -1894,7 +1894,7 @@
       "sourcePath": "skills/test-driven-development",
       "source": "superpowers",
       "rank": 23,
-      "installs": 322452,
+      "installs": 323199,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -1931,7 +1931,7 @@
       "sourcePath": "skills/requesting-code-review",
       "source": "superpowers",
       "rank": 24,
-      "installs": 320588,
+      "installs": 321220,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -1968,7 +1968,7 @@
       "sourcePath": "skills/executing-plans",
       "source": "superpowers",
       "rank": 25,
-      "installs": 300668,
+      "installs": 301333,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -2005,7 +2005,7 @@
       "sourcePath": "skills/copywriting",
       "source": "marketing",
       "rank": 26,
-      "installs": 297990,
+      "installs": 298856,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -2080,7 +2080,7 @@
       "sourcePath": "skills/seo-audit",
       "source": "marketing",
       "rank": 27,
-      "installs": 293900,
+      "installs": 294675,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -2155,7 +2155,7 @@
       "sourcePath": "skills/subagent-driven-development",
       "source": "superpowers",
       "rank": 28,
-      "installs": 293698,
+      "installs": 294289,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -2192,7 +2192,7 @@
       "sourcePath": "skills/pptx",
       "source": "anthropic",
       "rank": 29,
-      "installs": 284324,
+      "installs": 284808,
       "license": "Apache-2.0",
       "plugin": {
         "name": "document-skills",
@@ -2218,7 +2218,7 @@
       "sourcePath": "skills/receiving-code-review",
       "source": "superpowers",
       "rank": 30,
-      "installs": 277205,
+      "installs": 277813,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -2255,7 +2255,7 @@
       "sourcePath": "skills/dispatching-parallel-agents",
       "source": "superpowers",
       "rank": 31,
-      "installs": 272096,
+      "installs": 272677,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -2292,7 +2292,7 @@
       "sourcePath": "skills/writing-skills",
       "source": "superpowers",
       "rank": 32,
-      "installs": 271567,
+      "installs": 272183,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -2329,7 +2329,7 @@
       "sourcePath": "skills/using-git-worktrees",
       "source": "superpowers",
       "rank": 33,
-      "installs": 271182,
+      "installs": 271775,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -2366,7 +2366,7 @@
       "sourcePath": "skills/finishing-a-development-branch",
       "source": "superpowers",
       "rank": 34,
-      "installs": 268373,
+      "installs": 268989,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -2403,7 +2403,7 @@
       "sourcePath": "skills/pdf",
       "source": "anthropic",
       "rank": 35,
-      "installs": 256807,
+      "installs": 257287,
       "license": "Apache-2.0",
       "plugin": {
         "name": "document-skills",
@@ -2429,7 +2429,7 @@
       "sourcePath": "skills/playwright-cli",
       "source": "playwright",
       "rank": 36,
-      "installs": 250949,
+      "installs": 251498,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -2445,7 +2445,7 @@
       "sourcePath": "skills/docx",
       "source": "anthropic",
       "rank": 37,
-      "installs": 244315,
+      "installs": 244757,
       "license": "Apache-2.0",
       "plugin": {
         "name": "document-skills",
@@ -2471,7 +2471,7 @@
       "sourcePath": "skills/webapp-testing",
       "source": "anthropic",
       "rank": 38,
-      "installs": 241145,
+      "installs": 241904,
       "license": "Apache-2.0",
       "plugin": {
         "name": "example-skills",
@@ -2505,7 +2505,7 @@
       "sourcePath": "skills/xlsx",
       "source": "anthropic",
       "rank": 39,
-      "installs": 223653,
+      "installs": 224063,
       "license": "Apache-2.0",
       "plugin": {
         "name": "document-skills",
@@ -2531,7 +2531,7 @@
       "sourcePath": "skills/content-strategy",
       "source": "marketing",
       "rank": 40,
-      "installs": 209294,
+      "installs": 209910,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -2606,7 +2606,7 @@
       "sourcePath": "skills/marketing-psychology",
       "source": "marketing",
       "rank": 41,
-      "installs": 207778,
+      "installs": 208337,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -2682,7 +2682,7 @@
       "source": "firebase-skills",
       "topic": "cloud-infrastructure",
       "rank": 42,
-      "installs": 202722,
+      "installs": 203061,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -2693,6 +2693,22 @@
       }
     },
     {
+      "id": "cloudflare",
+      "slug": "cloudflare",
+      "sourcePath": "skills/cloudflare",
+      "source": "cloudflare",
+      "rank": 43,
+      "installs": 198185,
+      "license": "Apache-2.0",
+      "plugin": null,
+      "download": {
+        "zip": "/downloads/cloudflare.zip",
+        "skillMd": "/downloads/cloudflare/SKILL.md",
+        "bytes": 141637,
+        "files": 131
+      }
+    },
+    {
       "id": "ai-seo",
       "slug": "ai-seo",
       "sourcePath": "skills/ai-seo",
@@ -2700,8 +2716,8 @@
       "covers": [
         "chatgpt"
       ],
-      "rank": 43,
-      "installs": 197314,
+      "rank": 44,
+      "installs": 197919,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -2771,29 +2787,13 @@
       }
     },
     {
-      "id": "cloudflare",
-      "slug": "cloudflare",
-      "sourcePath": "skills/cloudflare",
-      "source": "cloudflare",
-      "rank": 44,
-      "installs": 197184,
-      "license": "Apache-2.0",
-      "plugin": null,
-      "download": {
-        "zip": "/downloads/cloudflare.zip",
-        "skillMd": "/downloads/cloudflare/SKILL.md",
-        "bytes": 141637,
-        "files": 131
-      }
-    },
-    {
       "id": "firebase-hosting-basics",
       "slug": "firebase-hosting-basics",
       "sourcePath": "skills/firebase-hosting-basics",
       "source": "firebase-skills",
       "topic": "cloud-infrastructure",
       "rank": 45,
-      "installs": 196526,
+      "installs": 196865,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -2810,7 +2810,7 @@
       "source": "firebase-skills",
       "topic": "cloud-infrastructure",
       "rank": 46,
-      "installs": 195614,
+      "installs": 195943,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -2826,7 +2826,7 @@
       "sourcePath": "skills/copy-editing",
       "source": "marketing",
       "rank": 47,
-      "installs": 190491,
+      "installs": 191030,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -2901,7 +2901,7 @@
       "sourcePath": "skills/wrangler",
       "source": "cloudflare",
       "rank": 48,
-      "installs": 186989,
+      "installs": 187974,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -2917,7 +2917,7 @@
       "sourcePath": "skills/programmatic-seo",
       "source": "marketing",
       "rank": 49,
-      "installs": 186845,
+      "installs": 187309,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -2992,7 +2992,7 @@
       "sourcePath": "skills/workers-best-practices",
       "source": "cloudflare",
       "rank": 50,
-      "installs": 184397,
+      "installs": 185398,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -3008,7 +3008,7 @@
       "sourcePath": "skills/marketing-ideas",
       "source": "marketing",
       "rank": 51,
-      "installs": 182304,
+      "installs": 182754,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -3083,7 +3083,7 @@
       "sourcePath": "skills/ad-creative",
       "source": "marketing",
       "rank": 52,
-      "installs": 175186,
+      "installs": 175721,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -3159,7 +3159,7 @@
       "source": "prisma-skills",
       "topic": "databases",
       "rank": 53,
-      "installs": 170348,
+      "installs": 172446,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -3175,7 +3175,7 @@
       "sourcePath": "skills/web-perf",
       "source": "cloudflare",
       "rank": 54,
-      "installs": 165144,
+      "installs": 166113,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -3191,7 +3191,7 @@
       "sourcePath": "skills/durable-objects",
       "source": "cloudflare",
       "rank": 55,
-      "installs": 164703,
+      "installs": 165651,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -3207,7 +3207,7 @@
       "sourcePath": "skills/cold-email",
       "source": "marketing",
       "rank": 56,
-      "installs": 164338,
+      "installs": 164847,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -3283,7 +3283,7 @@
       "source": "firebase-skills",
       "topic": "databases",
       "rank": 57,
-      "installs": 162284,
+      "installs": 162631,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -3299,7 +3299,7 @@
       "sourcePath": "skills/mcp-builder",
       "source": "anthropic",
       "rank": 58,
-      "installs": 161938,
+      "installs": 162326,
       "license": "Apache-2.0",
       "plugin": {
         "name": "example-skills",
@@ -3333,7 +3333,7 @@
       "sourcePath": "skills/agents-sdk",
       "source": "cloudflare",
       "rank": 59,
-      "installs": 159710,
+      "installs": 160652,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -3349,7 +3349,7 @@
       "sourcePath": "skills/canvas-design",
       "source": "anthropic",
       "rank": 60,
-      "installs": 159269,
+      "installs": 159878,
       "license": "Apache-2.0",
       "plugin": {
         "name": "example-skills",
@@ -3383,7 +3383,7 @@
       "sourcePath": "skills/site-architecture",
       "source": "marketing",
       "rank": 61,
-      "installs": 159234,
+      "installs": 159699,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -3459,7 +3459,7 @@
       "source": "firebase-skills",
       "topic": "testing-review",
       "rank": 62,
-      "installs": 157679,
+      "installs": 158011,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -3475,7 +3475,7 @@
       "sourcePath": "skills/cloudflare-email-service",
       "source": "cloudflare",
       "rank": 63,
-      "installs": 154133,
+      "installs": 155066,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -3491,7 +3491,7 @@
       "sourcePath": "skills/sales-enablement",
       "source": "marketing",
       "rank": 64,
-      "installs": 153994,
+      "installs": 154485,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -3566,7 +3566,7 @@
       "sourcePath": "skills/churn-prevention",
       "source": "marketing",
       "rank": 65,
-      "installs": 153452,
+      "installs": 153871,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -3641,7 +3641,7 @@
       "sourcePath": "skills/customer-research",
       "source": "marketing",
       "rank": 66,
-      "installs": 152280,
+      "installs": 152771,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -3717,7 +3717,7 @@
       "source": "firebase-skills",
       "topic": "cloud-infrastructure",
       "rank": 67,
-      "installs": 147114,
+      "installs": 147443,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -3733,7 +3733,7 @@
       "sourcePath": "skills/lead-magnets",
       "source": "marketing",
       "rank": 68,
-      "installs": 146816,
+      "installs": 147246,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -3808,7 +3808,7 @@
       "sourcePath": "skills/cloudflare-one",
       "source": "cloudflare",
       "rank": 69,
-      "installs": 145784,
+      "installs": 146719,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -3824,7 +3824,7 @@
       "sourcePath": "skills/revops",
       "source": "marketing",
       "rank": 70,
-      "installs": 145648,
+      "installs": 146058,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -3899,7 +3899,7 @@
       "sourcePath": "skills/turnstile-spin",
       "source": "cloudflare",
       "rank": 71,
-      "installs": 144830,
+      "installs": 145758,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -3915,7 +3915,7 @@
       "sourcePath": "skills/cloudflare-one-migrations",
       "source": "cloudflare",
       "rank": 72,
-      "installs": 140692,
+      "installs": 141617,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -3931,7 +3931,7 @@
       "sourcePath": "skills/cro",
       "source": "marketing",
       "rank": 73,
-      "installs": 134747,
+      "installs": 135359,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -4006,7 +4006,7 @@
       "sourcePath": "skills/web-artifacts-builder",
       "source": "anthropic",
       "rank": 74,
-      "installs": 134618,
+      "installs": 134899,
       "license": "Apache-2.0",
       "plugin": {
         "name": "example-skills",
@@ -4040,7 +4040,7 @@
       "sourcePath": "skills/brand-guidelines",
       "source": "anthropic",
       "rank": 75,
-      "installs": 133267,
+      "installs": 133521,
       "license": "Apache-2.0",
       "plugin": {
         "name": "example-skills",
@@ -4074,7 +4074,7 @@
       "sourcePath": "skills/competitor-profiling",
       "source": "marketing",
       "rank": 76,
-      "installs": 130450,
+      "installs": 130903,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -4149,7 +4149,7 @@
       "sourcePath": "skills/social",
       "source": "marketing",
       "rank": 77,
-      "installs": 129633,
+      "installs": 130222,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -4224,7 +4224,7 @@
       "sourcePath": "skills/product-marketing",
       "source": "marketing",
       "rank": 78,
-      "installs": 124813,
+      "installs": 125385,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -4299,7 +4299,7 @@
       "sourcePath": "skills/community-marketing",
       "source": "marketing",
       "rank": 79,
-      "installs": 122575,
+      "installs": 123004,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -4374,7 +4374,7 @@
       "sourcePath": "skills/video",
       "source": "marketing",
       "rank": 80,
-      "installs": 121854,
+      "installs": 122330,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -4449,7 +4449,7 @@
       "sourcePath": "skills/image",
       "source": "marketing",
       "rank": 81,
-      "installs": 121133,
+      "installs": 121583,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -4524,7 +4524,7 @@
       "sourcePath": "skills/analytics",
       "source": "marketing",
       "rank": 82,
-      "installs": 120829,
+      "installs": 121302,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -4594,12 +4594,28 @@
       }
     },
     {
+      "id": "sandbox-stable",
+      "slug": "sandbox-stable",
+      "sourcePath": "skills/sandbox-stable",
+      "source": "cloudflare",
+      "rank": 83,
+      "installs": 120451,
+      "license": "Apache-2.0",
+      "plugin": null,
+      "download": {
+        "zip": "/downloads/sandbox-stable.zip",
+        "skillMd": "/downloads/sandbox-stable/SKILL.md",
+        "bytes": 8932,
+        "files": 3
+      }
+    },
+    {
       "id": "ads",
       "slug": "ads",
       "sourcePath": "skills/ads",
       "source": "marketing",
-      "rank": 83,
-      "installs": 119922,
+      "rank": 84,
+      "installs": 120397,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -4669,28 +4685,12 @@
       }
     },
     {
-      "id": "sandbox-stable",
-      "slug": "sandbox-stable",
-      "sourcePath": "skills/sandbox-stable",
-      "source": "cloudflare",
-      "rank": 84,
-      "installs": 119528,
-      "license": "Apache-2.0",
-      "plugin": null,
-      "download": {
-        "zip": "/downloads/sandbox-stable.zip",
-        "skillMd": "/downloads/sandbox-stable/SKILL.md",
-        "bytes": 8932,
-        "files": 3
-      }
-    },
-    {
       "id": "pricing",
       "slug": "pricing",
       "sourcePath": "skills/pricing",
       "source": "marketing",
       "rank": 85,
-      "installs": 119016,
+      "installs": 119579,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -4765,7 +4765,7 @@
       "sourcePath": "skills/sandbox-next",
       "source": "cloudflare",
       "rank": 86,
-      "installs": 118605,
+      "installs": 119525,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -4781,7 +4781,7 @@
       "sourcePath": "skills/sandbox-migrate-to-next",
       "source": "cloudflare",
       "rank": 87,
-      "installs": 118481,
+      "installs": 119401,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -4797,7 +4797,7 @@
       "sourcePath": "skills/theme-factory",
       "source": "anthropic",
       "rank": 88,
-      "installs": 118151,
+      "installs": 118453,
       "license": "Apache-2.0",
       "plugin": {
         "name": "example-skills",
@@ -4831,7 +4831,7 @@
       "sourcePath": "skills/directory-submissions",
       "source": "marketing",
       "rank": 89,
-      "installs": 117928,
+      "installs": 118343,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -4906,7 +4906,7 @@
       "sourcePath": "skills/schema",
       "source": "marketing",
       "rank": 90,
-      "installs": 117092,
+      "installs": 117602,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -4981,7 +4981,7 @@
       "sourcePath": "skills/launch",
       "source": "marketing",
       "rank": 91,
-      "installs": 113819,
+      "installs": 114286,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -5056,7 +5056,7 @@
       "sourcePath": "skills/emails",
       "source": "marketing",
       "rank": 92,
-      "installs": 113475,
+      "installs": 113948,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -5131,7 +5131,7 @@
       "sourcePath": "skills/competitors",
       "source": "marketing",
       "rank": 93,
-      "installs": 112367,
+      "installs": 112796,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -5206,7 +5206,7 @@
       "sourcePath": "skills/co-marketing",
       "source": "marketing",
       "rank": 94,
-      "installs": 112128,
+      "installs": 112540,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -5281,7 +5281,7 @@
       "sourcePath": "skills/code-review-and-quality",
       "source": "addyosmani",
       "rank": 95,
-      "installs": 111633,
+      "installs": 112168,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -5297,7 +5297,7 @@
       "sourcePath": "skills/ab-testing",
       "source": "marketing",
       "rank": 96,
-      "installs": 111379,
+      "installs": 111821,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -5372,7 +5372,7 @@
       "sourcePath": "plugins/javascript-typescript/skills/typescript-advanced-types",
       "source": "wshobson",
       "rank": 97,
-      "installs": 110719,
+      "installs": 110881,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -5391,7 +5391,7 @@
         "chatgpt"
       ],
       "rank": 98,
-      "installs": 110481,
+      "installs": 110683,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -5407,7 +5407,7 @@
       "sourcePath": "skills/algorithmic-art",
       "source": "anthropic",
       "rank": 99,
-      "installs": 109642,
+      "installs": 109905,
       "license": "Apache-2.0",
       "plugin": {
         "name": "example-skills",
@@ -5441,7 +5441,7 @@
       "sourcePath": "skills/aso",
       "source": "marketing",
       "rank": 100,
-      "installs": 108463,
+      "installs": 108895,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -5516,7 +5516,7 @@
       "sourcePath": "plugins/obsidian/skills/obsidian-markdown",
       "source": "obsidian",
       "rank": 101,
-      "installs": 107560,
+      "installs": 107741,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -5532,7 +5532,7 @@
       "sourcePath": "skills/onboarding",
       "source": "marketing",
       "rank": 102,
-      "installs": 107008,
+      "installs": 107440,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -5607,7 +5607,7 @@
       "sourcePath": "skills/free-tools",
       "source": "marketing",
       "rank": 103,
-      "installs": 106062,
+      "installs": 106481,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -5682,7 +5682,7 @@
       "sourcePath": "skills/referrals",
       "source": "marketing",
       "rank": 104,
-      "installs": 105150,
+      "installs": 105579,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -5757,7 +5757,7 @@
       "sourcePath": "skills/signup",
       "source": "marketing",
       "rank": 105,
-      "installs": 104179,
+      "installs": 104602,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -5832,7 +5832,7 @@
       "sourcePath": "skills/marketing-plan",
       "source": "marketing",
       "rank": 106,
-      "installs": 103971,
+      "installs": 104465,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -5907,7 +5907,7 @@
       "sourcePath": "skills/paywalls",
       "source": "marketing",
       "rank": 107,
-      "installs": 103145,
+      "installs": 103577,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -5982,7 +5982,7 @@
       "sourcePath": "skills/popups",
       "source": "marketing",
       "rank": 108,
-      "installs": 102473,
+      "installs": 102886,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -6057,7 +6057,7 @@
       "sourcePath": "skills/prospecting",
       "source": "marketing",
       "rank": 109,
-      "installs": 100389,
+      "installs": 100884,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -6132,7 +6132,7 @@
       "sourcePath": "skills/spec-driven-development",
       "source": "addyosmani",
       "rank": 110,
-      "installs": 98416,
+      "installs": 98852,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -6148,7 +6148,7 @@
       "sourcePath": "skills/internal-comms",
       "source": "anthropic",
       "rank": 111,
-      "installs": 97810,
+      "installs": 98028,
       "license": "Apache-2.0",
       "plugin": {
         "name": "example-skills",
@@ -6182,7 +6182,7 @@
       "sourcePath": "skills/api-and-interface-design",
       "source": "addyosmani",
       "rank": 112,
-      "installs": 96952,
+      "installs": 97398,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -6198,7 +6198,7 @@
       "sourcePath": "skills/documentation-and-adrs",
       "source": "addyosmani",
       "rank": 113,
-      "installs": 96922,
+      "installs": 97345,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -6214,7 +6214,7 @@
       "sourcePath": "skills/planning-and-task-breakdown",
       "source": "addyosmani",
       "rank": 114,
-      "installs": 96832,
+      "installs": 97255,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -6230,7 +6230,7 @@
       "sourcePath": "skills/code-simplification",
       "source": "addyosmani",
       "rank": 115,
-      "installs": 96675,
+      "installs": 97129,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -6246,7 +6246,7 @@
       "sourcePath": "skills/sms",
       "source": "marketing",
       "rank": 116,
-      "installs": 96021,
+      "installs": 96435,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -6321,7 +6321,7 @@
       "sourcePath": "skills/offers",
       "source": "marketing",
       "rank": 117,
-      "installs": 95571,
+      "installs": 96124,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -6396,7 +6396,7 @@
       "sourcePath": "skills/nextjs-on-cloudflare",
       "source": "cloudflare",
       "rank": 118,
-      "installs": 94083,
+      "installs": 95006,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -6412,7 +6412,7 @@
       "sourcePath": "skills/test-driven-development",
       "source": "addyosmani",
       "rank": 119,
-      "installs": 94001,
+      "installs": 94419,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -6428,7 +6428,7 @@
       "sourcePath": "skills/incremental-implementation",
       "source": "addyosmani",
       "rank": 120,
-      "installs": 93619,
+      "installs": 94032,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -6444,7 +6444,7 @@
       "sourcePath": "skills/claude-api",
       "source": "anthropic",
       "rank": 121,
-      "installs": 92282,
+      "installs": 92514,
       "license": "Apache-2.0",
       "plugin": {
         "name": "claude-api",
@@ -6467,7 +6467,7 @@
       "sourcePath": "skills/slack-gif-creator",
       "source": "anthropic",
       "rank": 122,
-      "installs": 91967,
+      "installs": 92195,
       "license": "Apache-2.0",
       "plugin": {
         "name": "example-skills",
@@ -6501,7 +6501,7 @@
       "sourcePath": "skills/gws-gmail",
       "source": "googleworkspace",
       "rank": 123,
-      "installs": 91732,
+      "installs": 91929,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -6517,7 +6517,7 @@
       "sourcePath": "plugins/obsidian/skills/obsidian-bases",
       "source": "obsidian",
       "rank": 124,
-      "installs": 91058,
+      "installs": 91202,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -6533,7 +6533,7 @@
       "sourcePath": "skills/source-driven-development",
       "source": "addyosmani",
       "rank": 125,
-      "installs": 89450,
+      "installs": 89845,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -6549,7 +6549,7 @@
       "sourcePath": "skills/interview-me",
       "source": "addyosmani",
       "rank": 126,
-      "installs": 89394,
+      "installs": 89820,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -6565,7 +6565,7 @@
       "sourcePath": "skills/public-relations",
       "source": "marketing",
       "rank": 127,
-      "installs": 87220,
+      "installs": 87636,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -6640,7 +6640,7 @@
       "sourcePath": "plugins/obsidian/skills/json-canvas",
       "source": "obsidian",
       "rank": 128,
-      "installs": 85147,
+      "installs": 85277,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -6656,7 +6656,7 @@
       "sourcePath": "plugins/expo/skills/expo-dev-client",
       "source": "expo",
       "rank": 129,
-      "installs": 84743,
+      "installs": 84908,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -6672,7 +6672,7 @@
       "sourcePath": "skills/gws-drive",
       "source": "googleworkspace",
       "rank": 130,
-      "installs": 83138,
+      "installs": 83305,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -6688,7 +6688,7 @@
       "sourcePath": "skills/gws-gmail-send",
       "source": "googleworkspace",
       "rank": 131,
-      "installs": 81156,
+      "installs": 81306,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -6704,7 +6704,7 @@
       "sourcePath": "skills/marketing-loops",
       "source": "marketing",
       "rank": 132,
-      "installs": 80052,
+      "installs": 80469,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -6779,7 +6779,7 @@
       "sourcePath": "skills/marketing-council",
       "source": "marketing",
       "rank": 133,
-      "installs": 78135,
+      "installs": 78559,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -6857,7 +6857,7 @@
         "chatgpt"
       ],
       "rank": 134,
-      "installs": 76493,
+      "installs": 76630,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -6892,7 +6892,7 @@
       "sourcePath": "plugins/stitch-utilities/skills/design-md",
       "source": "stitch",
       "rank": 136,
-      "installs": 74785,
+      "installs": 74963,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -6908,7 +6908,7 @@
       "sourcePath": "skills/gws-shared",
       "source": "googleworkspace",
       "rank": 137,
-      "installs": 74068,
+      "installs": 74197,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -6924,7 +6924,7 @@
       "sourcePath": "skills/k2",
       "source": "cloudflare",
       "rank": 138,
-      "installs": 71043,
+      "installs": 71961,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -6935,12 +6935,28 @@
       }
     },
     {
+      "id": "basin",
+      "slug": "basin",
+      "sourcePath": "skills/basin",
+      "source": "cloudflare",
+      "rank": 139,
+      "installs": 71870,
+      "license": "Apache-2.0",
+      "plugin": null,
+      "download": {
+        "zip": "/downloads/basin.zip",
+        "skillMd": "/downloads/basin/SKILL.md",
+        "bytes": 32839,
+        "files": 18
+      }
+    },
+    {
       "id": "influencer-marketing",
       "slug": "influencer-marketing",
       "sourcePath": "skills/influencer-marketing",
       "source": "marketing",
-      "rank": 139,
-      "installs": 71009,
+      "rank": 140,
+      "installs": 71426,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -7010,28 +7026,12 @@
       }
     },
     {
-      "id": "basin",
-      "slug": "basin",
-      "sourcePath": "skills/basin",
-      "source": "cloudflare",
-      "rank": 140,
-      "installs": 70953,
-      "license": "Apache-2.0",
-      "plugin": null,
-      "download": {
-        "zip": "/downloads/basin.zip",
-        "skillMd": "/downloads/basin/SKILL.md",
-        "bytes": 32839,
-        "files": 18
-      }
-    },
-    {
       "id": "attribution",
       "slug": "attribution",
       "sourcePath": "skills/attribution",
       "source": "marketing",
       "rank": 141,
-      "installs": 70721,
+      "installs": 71140,
       "license": "MIT",
       "plugin": {
         "name": "marketing-skills",
@@ -7106,7 +7106,7 @@
       "sourcePath": "skills/gws-calendar",
       "source": "googleworkspace",
       "rank": 142,
-      "installs": 69180,
+      "installs": 69342,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -7123,7 +7123,7 @@
       "source": "neon-skills",
       "topic": "databases",
       "rank": 143,
-      "installs": 68401,
+      "installs": 69019,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -7139,7 +7139,7 @@
       "sourcePath": "plugins/stitch-utilities/skills/enhance-prompt",
       "source": "stitch",
       "rank": 144,
-      "installs": 67794,
+      "installs": 67968,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -7155,7 +7155,7 @@
       "sourcePath": "skills/diagnosing-superpowers",
       "source": "superpowers",
       "rank": 145,
-      "installs": 67409,
+      "installs": 67903,
       "license": "MIT",
       "plugin": {
         "name": "superpowers",
@@ -7192,7 +7192,7 @@
       "sourcePath": "skills/gws-sheets",
       "source": "googleworkspace",
       "rank": 146,
-      "installs": 66858,
+      "installs": 66984,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -7208,7 +7208,7 @@
       "sourcePath": "skills/gws-docs",
       "source": "googleworkspace",
       "rank": 147,
-      "installs": 66520,
+      "installs": 66679,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -7224,7 +7224,7 @@
       "sourcePath": "plugins/stitch-utilities/skills/stitch-loop",
       "source": "stitch",
       "rank": 148,
-      "installs": 64643,
+      "installs": 64798,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -7240,7 +7240,7 @@
       "sourcePath": "skills/cf-cli",
       "source": "cloudflare",
       "rank": 149,
-      "installs": 63648,
+      "installs": 64608,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -7256,7 +7256,7 @@
       "sourcePath": "skills/workers-profiling",
       "source": "cloudflare",
       "rank": 150,
-      "installs": 63361,
+      "installs": 64276,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -7272,7 +7272,7 @@
       "sourcePath": "plugins/stitch-build/skills/shadcn-ui",
       "source": "stitch",
       "rank": 151,
-      "installs": 62025,
+      "installs": 62179,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -7288,7 +7288,7 @@
       "sourcePath": "skills/gateway-workers",
       "source": "cloudflare",
       "rank": 152,
-      "installs": 58451,
+      "installs": 59358,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -7304,7 +7304,7 @@
       "sourcePath": "plugins/expo/skills/expo-module",
       "source": "expo",
       "rank": 153,
-      "installs": 57664,
+      "installs": 57808,
       "license": "MIT",
       "plugin": null,
       "download": {
@@ -7320,7 +7320,7 @@
       "sourcePath": "skills/gws-sheets-read",
       "source": "googleworkspace",
       "rank": 154,
-      "installs": 56957,
+      "installs": 57063,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -7336,7 +7336,7 @@
       "sourcePath": "skills/gws-docs-write",
       "source": "googleworkspace",
       "rank": 155,
-      "installs": 56837,
+      "installs": 56986,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
@@ -7352,7 +7352,7 @@
       "sourcePath": "skills/gws-calendar-agenda",
       "source": "googleworkspace",
       "rank": 156,
-      "installs": 56042,
+      "installs": 56187,
       "license": "Apache-2.0",
       "plugin": null,
       "download": {
